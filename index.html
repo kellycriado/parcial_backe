@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BiblioTech</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>BiblioTech</h1>
+
+        <form id="formLibro">
+
+            <input 
+                type="text"
+                id="isbn"
+                placeholder="ISBN"
+                required
+            >
+
+            <input 
+                type="text"
+                id="titulo"
+                placeholder="Título"
+                required
+            >
+
+            <input 
+                type="text"
+                id="autor"
+                placeholder="Autor"
+                required
+            >
+
+            <input 
+                type="number"
+                id="precioBase"
+                placeholder="Precio Base"
+                min="0"
+                required
+            >
+
+            <select id="estadoConservacion" required>
+
+                <option value="">
+                    Estado
+                </option>
+
+                <option value="N">
+                    Nuevo
+                </option>
+
+                <option value="B">
+                    Bueno
+                </option>
+
+                <option value="R">
+                    Regular
+                </option>
+
+                <option value="D">
+                    Deteriorado
+                </option>
+
+            </select>
+
+            <select id="tipoLibro" required>
+
+                <option value="">
+                    Tipo
+                </option>
+
+                <option value="Fisico">
+                    Físico
+                </option>
+
+                <option value="Digital">
+                    Digital
+                </option>
+
+            </select>
+
+            <input 
+                type="text"
+                id="extra"
+                placeholder="Ubicación o Formato"
+                required
+            >
+
+            <button type="submit">
+                Guardar Libro
+            </button>
+
+        </form>
+
+        <h2>Listado de Libros</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ISBN</th>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Tipo</th>
+                    <th>Estado</th>
+                    <th>Precio Base</th>
+                    <th>Precio Venta</th>
+                    <th>Extra</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaLibros"></tbody>
+
+        </table>
+
+        <h2 id="totalInventario"></h2>
+
+    </div>
+
+    <script type="module" src="js/controller/app.js"></script>
+
+</body>
+
+</html>
